@@ -73,7 +73,7 @@ export const Logo: React.FC<LogoProps> = ({
         
         {/* Brand Name in Roman Serif (Cinzel) */}
         <h2 className="font-cinzel text-3xl md:text-5xl lg:text-6xl text-[#C5A880] tracking-[0.08em] uppercase select-none leading-none">
-          JIMENA GIL
+          AGENCIA
         </h2>
         
         {/* Subtitle in Spaced Sans-Serif (Outfit) */}
@@ -95,7 +95,7 @@ export const Logo: React.FC<LogoProps> = ({
       
       <div className={`flex flex-col select-none ${textClassName}`}>
         <span className="font-cinzel text-lg md:text-xl text-[#C5A880] tracking-[0.06em] leading-none uppercase font-semibold">
-          JIMENA GIL
+          AGENCIA
         </span>
         <span className="font-sans text-[8px] md:text-[9px] text-white/40 tracking-[0.4em] uppercase mt-1.5 leading-none">
           REAL ESTATE

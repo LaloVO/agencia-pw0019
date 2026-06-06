@@ -63,7 +63,7 @@ const PropertyDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{property.nombre} | {user?.nombre_usuario ?? 'JG Real Estate'}</title>
+        <title>{property.nombre} | {user?.nombre_usuario ?? 'Agencia'}</title>
         <meta name="description" content={property.descripcion ?? property.nombre} />
       </Helmet>
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const JimenaServices = () => {
+const AgentServices = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -93,4 +93,4 @@ const JimenaServices = () => {
   );
 };
 
-export default JimenaServices;
+export default AgentServices;

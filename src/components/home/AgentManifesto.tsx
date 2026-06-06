@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const JimenaManifesto = () => {
+const AgentManifesto = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -84,4 +84,4 @@ const JimenaManifesto = () => {
   );
 };
 
-export default JimenaManifesto;
+export default AgentManifesto;

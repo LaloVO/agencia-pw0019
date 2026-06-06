@@ -222,7 +222,7 @@ const MapPage = () => {
   return (
     <>
       <Helmet>
-        <title>Explorar Propiedades | JG Real Estate</title>
+        <title>Explorar Propiedades | Agencia</title>
         <meta
           name="description"
           content="Explora el inventario de exclusivas propiedades en Atizapán de Zaragoza a través de nuestro mapa interactivo."

@@ -34,7 +34,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/5 text-[9px] text-white/30 uppercase tracking-widest flex flex-col sm:flex-row justify-between gap-4 font-sans">
-          <span>© {new Date().getFullYear()} {site?.site_name || 'JG Real Estate'}</span>
+          <span>© {new Date().getFullYear()} {site?.site_name || 'Agencia'}</span>
           <span>Todos los derechos reservados</span>
         </div>
       </div>

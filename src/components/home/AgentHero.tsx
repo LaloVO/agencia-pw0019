@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useSiteUser } from '@/hooks/useSiteUser';
 import { Logo } from '../Logo';
 
-const JimenaHero = () => {
+const AgentHero = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [query, setQuery] = useState('');
   const [action, setAction] = useState('1'); // '1' = Venta, '2' = Renta
@@ -101,7 +101,7 @@ const JimenaHero = () => {
           }
         }
       } catch (error) {
-        console.error('Error geocoding in JimenaHero:', error);
+        console.error('Error geocoding in AgentHero:', error);
       }
     }
     
@@ -129,7 +129,7 @@ const JimenaHero = () => {
         >
           <Logo variant="icon" iconClassName="h-9 w-9 text-primary mb-1" />
           <span className="font-cinzel text-[11px] md:text-xs uppercase tracking-[0.35em] text-[#C5A880] font-bold">
-            JIMENA GIL
+            AGENCIA
           </span>
           <span className="font-sans text-[7.5px] uppercase tracking-[0.45em] text-white/40 font-bold -mt-0.5">
             REAL ESTATE
@@ -256,4 +256,4 @@ const JimenaHero = () => {
   );
 };
 
-export default JimenaHero;
+export default AgentHero;

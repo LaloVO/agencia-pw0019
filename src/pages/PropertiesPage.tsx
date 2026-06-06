@@ -10,7 +10,7 @@ export default function PropertiesPage() {
   const { properties, isLoading } = useProperties({ limit: 100 });
   const { site } = useSiteUser();
 
-  const brandName = site?.site_name || 'JG Real Estate';
+  const brandName = site?.site_name || 'Agencia';
 
   return (
     <>
